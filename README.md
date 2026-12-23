@@ -15,7 +15,11 @@ This project uses **real public data** from US Customs and Border Protection (CB
 
 ![Average wait by number of open booths](reports/booths_vs_wait.png)
 
-**What a shift manager could do with this:** look first at 04:00 to 05:59 and 10:00 to 10:59, where waits are longest, rather than at the afternoon peak.
+## What I would tell a shift manager
+
+Check the 05:00 and 10:00 hours before the afternoon peak. At 05:00, about 1,030 passengers arrive for 12 to 13 open booths, the heaviest load per booth of the day, and they wait 24 minutes on average. At 10:00, about 890 arrive for 17 booths and wait 25.
+
+I would trial a few extra booths in those two hours for a month, then compare the waits with the month before and with the same month last year. The data suggests a gain of about 0.4 minutes per booth on average, so I would not promise a big drop. The trial would show whether the effect is larger in these hours.
 
 ## How it works
 
