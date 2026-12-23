@@ -1,0 +1,51 @@
+{
+  "rows": 12935,
+  "accepted": 12932,
+  "rejected": 3,
+  "missing_days": [
+    "2025-01-21"
+  ],
+  "passengers": 10799528,
+  "avg_wait": 19.8,
+  "us_avg_wait": 15.4,
+  "non_us_avg_wait": 26.5,
+  "pct_over_60": 3.8,
+  "longest_wait_hours": {
+    "10": 24.8,
+    "5": 23.9,
+    "4": 23.4
+  },
+  "busiest_hours": {
+    "17": 1657.0,
+    "14": 1533.0,
+    "16": 1495.0
+  },
+  "highest_load_hours": {
+    "5": 82.5,
+    "17": 78.6,
+    "14": 73.2
+  },
+  "hour_10": {
+    "hours": 728.0,
+    "passengers": 889.3,
+    "booths": 16.6,
+    "per_booth": 53.5,
+    "wait": 24.8
+  },
+  "hour_17": {
+    "hours": 729.0,
+    "passengers": 1656.7,
+    "booths": 21.1,
+    "per_booth": 78.6,
+    "wait": 19.2
+  },
+  "booths": {
+    "minutes_per_extra_booth": -0.4,
+    "ci95": [
+      -0.47,
+      -0.32
+    ],
+    "minutes_per_extra_100_passengers": 0.87,
+    "r_squared": 0.25
+  }
+}
